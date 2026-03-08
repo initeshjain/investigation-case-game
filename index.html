@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>FBI Case File — Homicide Investigation</title>
+
+        <style>
+            body {
+                margin: 0;
+                font-family: "Courier New", monospace;
+                background: #0a0f14;
+                color: #d7e1ec;
+            }
+
+            /* HEADER */
+
+            .header {
+                background: #02060a;
+                border-bottom: 3px solid #0f2a44;
+                padding: 20px;
+                text-align: center;
+            }
+
+            .header h1 {
+                letter-spacing: 3px;
+                color: #9bd1ff;
+            }
+
+            .case-id {
+                color: #6fa6d1;
+            }
+
+            /* CONTAINER */
+
+            .container {
+                width: 1100px;
+                margin: auto;
+                padding: 20px;
+            }
+
+            /* SECTION */
+
+            .section {
+                background: #0e151d;
+                border: 1px solid #1c2e3d;
+                margin-bottom: 30px;
+                padding: 20px;
+                border-radius: 6px;
+            }
+
+            .section h2 {
+                color: #7cc4ff;
+                border-bottom: 1px solid #1d3b55;
+                padding-bottom: 10px;
+            }
+
+            /* TWO COLUMN */
+
+            .grid {
+                display: grid;
+                grid-template-columns: 1fr 320px;
+                gap: 20px;
+            }
+
+            img {
+                width: 100%;
+                border: 2px solid #1c3c55;
+                border-radius: 4px;
+            }
+
+            /* SUSPECT GRID */
+
+            .suspects {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+
+            .suspect {
+                background: #101922;
+                padding: 10px;
+                border: 1px solid #223d54;
+                border-radius: 4px;
+            }
+
+            .suspect h3 {
+                color: #89c8ff;
+            }
+
+            /* EVIDENCE */
+
+            .evidence {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .evidence-card {
+                background: #0f1821;
+                border: 1px solid #1e3a51;
+                padding: 10px;
+            }
+
+            /* TIMELINE */
+
+            .timeline {
+                border-left: 3px solid #2f5c83;
+                padding-left: 20px;
+            }
+
+            .timeline div {
+                margin-bottom: 15px;
+            }
+
+            /* SOLUTION */
+
+            .solution {
+                display: none;
+                background: #2b0000;
+                border: 2px solid #880000;
+                padding: 20px;
+                margin-top: 20px;
+            }
+
+            button {
+                background: #0f3a5a;
+                border: none;
+                color: white;
+                padding: 12px 20px;
+                cursor: pointer;
+                font-size: 16px;
+            }
+
+            button:hover {
+                background: #1c5c89;
+            }
+
+            .footer {
+                text-align: center;
+                padding: 20px;
+                color: #4c6f8c;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="header">
+            <h1>FEDERAL INVESTIGATION BUREAU</h1>
+            <div class="case-id">CASE ID: H-0472 REDWOOD</div>
+        </div>
+
+        <div class="container">
+
+            <div class="section">
+                <h2>Location — Langford Mansion</h2>
+            
+                <div class="grid">
+            
+                    <div>
+                        <p>
+                            The incident took place at the Langford estate in Redwood Heights.
+                            The mansion hosted a private dinner attended by five individuals
+                            connected to Victor Langford's business and personal life.
+                        </p>
+            
+                        <p>
+                            Security logs confirm no external intrusions.
+                            The killer was almost certainly inside the mansion.
+                        </p>
+                    </div>
+            
+                    <div>
+                        <img src="images/mansion_exterior.png" alt="Mansion Exterior">
+                    </div>
+            
+                </div>
+            </div>
+
+            <!-- VICTIM -->
+
+            <div class="section">
+                <h2>Victim Profile</h2>
+
+                <div class="grid">
+
+                    <div>
+
+                        <p><b>Name:</b> Victor Langford</p>
+                        <p><b>Age:</b> 52</p>
+                        <p><b>Occupation:</b> Founder of Langford Robotics</p>
+
+                        <p>
+                            Victor Langford was one of the most influential technology entrepreneurs
+                            of the decade. Known for his work in artificial intelligence and robotics,
+                            he amassed a fortune exceeding $3 billion.
+
+                            Investigators discovered that Victor planned to reveal a secret
+                            project called <b>Project Aurora</b> on the night of his death.
+                            The project had the potential to shift control of his company
+                            and millions of dollars in intellectual property.
+                        </p>
+
+                    </div>
+
+                    <div>
+                        <img src="images/victim.png" alt="Victim Photo Placeholder">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CRIME SCENE -->
+
+            <div class="section">
+                <h2>Crime Scene Report</h2>
+
+                <div class="grid">
+
+                    <div>
+
+                        <p>
+                            Victor Langford was found dead inside his private study at
+                            11:45 PM during a private dinner event at his mansion.
+                        </p>
+
+                        <p>
+                            The victim collapsed beside his desk while holding a glass of whiskey.
+                            Autopsy reports confirm death caused by
+                            <b>Tetrodotoxin poisoning</b>.
+                        </p>
+
+                        <p>
+                            Security cameras in the hallway outside the study
+                            were disabled for <b>7 minutes</b> before the body was discovered.
+                        </p>
+
+                    </div>
+
+                    <div>
+                        <img src="images/crime_scene.png" alt="Crime Scene Placeholder">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FLOOR PLAN -->
+
+            <div class="section">
+                <h2>Mansion Layout</h2>
+
+                <img src="images/floor_plan.png" alt="Floor Plan Placeholder">
+
+            </div>
+
+            <!-- TIMELINE -->
+
+            <div class="section">
+                <h2>Timeline of Events</h2>
+
+                <div class="timeline">
+
+                    <div>
+                        <b>8:00 PM</b> — Guests arrive for dinner.
+                    </div>
+
+                    <div>
+                        <b>9:15 PM</b> — Victor announces he will reveal a major discovery.
+                    </div>
+
+                    <div>
+                        <b>10:30 PM</b> — Victor leaves dining hall and enters his study.
+                    </div>
+
+                    <div>
+                        <b>11:10 PM</b> — Loud noise heard by several guests.
+                    </div>
+
+                    <div>
+                        <b>11:45 PM</b> — Victor found dead.
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="section">
+            
+                <h2>Investigation Board</h2>
+            
+                <img src="images/investigation_board.png" alt="Investigation Board">
+            
+            </div>
+
+            <!-- SUSPECTS -->
+
+            <div class="section">
+                <h2>Suspects</h2>
+
+                <div class="suspects">
+
+                    <div class="suspect">
+                        <img src="images/suspect1.png">
+                        <h3>Olivia Chen</h3>
+                        <p>CFO. Financial records show irregular transactions.</p>
+                    </div>
+
+                    <div class="suspect">
+                        <img src="images/suspect2.png">
+                        <h3>Daniel Reed</h3>
+                        <p>Former partner who lost millions after company dispute.</p>
+                    </div>
+
+                    <div class="suspect">
+                        <img src="images/suspect3.png">
+                        <h3>Sophia Langford</h3>
+                        <p>Victor's wife. Sole inheritor of his fortune.</p>
+                    </div>
+
+                    <div class="suspect">
+                        <img src="images/suspect4.png">
+                        <h3>Marcus Doyle</h3>
+                        <p>Head of security with access to surveillance systems.</p>
+                    </div>
+
+                    <div class="suspect">
+                        <img src="images/suspect5.png">
+                        <h3>Elena Torres</h3>
+                        <p>AI scientist who opposed Project Aurora.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- EVIDENCE -->
+
+            <div class="section">
+                <h2>Evidence Log</h2>
+
+                <div class="evidence">
+
+                    <div class="evidence-card">
+                        <img src="images/toxicology_report.png">
+                        <p><b>Evidence 00:</b> Toxicology Report — Tetrodotoxin detected in bloodstream.</p>
+                    </div>
+
+                    <div class="evidence-card">
+                        <img src="images/evidence1.png">
+                        <p><b>Evidence 01:</b> Poisoned Whiskey Glass</p>
+                    </div>
+
+                    <div class="evidence-card">
+                        <img src="images/evidence_bag.png">
+                        <p><b>Evidence 01A:</b> Whiskey glass sealed in forensic evidence bag.</p>
+                    </div>
+
+                    <div class="evidence-card">
+                        <img src="images/evidence2.png">
+                        <p><b>Evidence 02:</b> Security Camera Logs</p>
+                    </div>
+
+                    <div class="evidence-card">
+                        <img src="images/evidence3.png">
+                        <p><b>Evidence 03:</b> Burned Contract Fragment</p>
+                    </div>
+
+                    <div class="evidence-card">
+                        <img src="images/evidence4.png">
+                        <p><b>Evidence 04:</b> Fingerprint Record</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="section">
+            
+                <h2>Detective Notes</h2>
+            
+                <div class="grid">
+            
+                    <div>
+            
+                        <p>
+                            Investigators noted several inconsistencies in witness statements.
+                        </p>
+            
+                        <ul>
+                            <li>Victor poured his own drink.</li>
+                            <li>The poison activates in 10 minutes.</li>
+                            <li>Cameras were disabled AFTER the poisoning.</li>
+                            <li>The study door was unlocked.</li>
+                        </ul>
+            
+                    </div>
+            
+                    <div>
+                        <img src="images/detective_notebook.png" alt="Detective Notebook">
+                    </div>
+            
+                </div>
+            
+            </div>
+
+            <!-- SOLUTION -->
+
+            <div class="section">
+
+                <h2>Case Resolution</h2>
+
+                <button onclick="reveal()">Reveal Killer</button>
+
+                <div id="solution" class="solution">
+
+                    <h3>Killer: Sophia Langford</h3>
+
+                    <p>
+                        Sophia poisoned Victor’s whiskey earlier in the evening.
+                        Victor later poured the drink himself, unknowingly consuming the toxin.
+                    </p>
+
+                    <p>
+                        She disabled the hallway cameras to enter the study
+                        and destroy the updated will that removed her inheritance.
+                    </p>
+
+                    <p>
+                        Her motive: secure the entire Langford fortune
+                        before Victor revealed Project Aurora and changed his will.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Federal Investigation Bureau — Internal Case System
+        </div>
+
+        <script>
+
+            function reveal() {
+                document.getElementById("solution").style.display = "block";
+            }
+
+        </script>
+
+    </body>
+
+</html>
